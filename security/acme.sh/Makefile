@@ -1,6 +1,6 @@
 PORTNAME=	acme.sh
 PORTVERSION=	3.1.7
-PORTREVISION=	1
+PORTREVISION=	2
 CATEGORIES=	security
 
 MAINTAINER=	dvl@FreeBSD.org
@@ -16,7 +16,8 @@ SHEBANG_FILES=	deploy/synology_dsm.sh
 CPE_VENDOR=	acme.sh_project
 
 USE_GITHUB=	yes
-GH_ACCOUNT=	acmesh-official
+GH_ACCOUNT=	rolsch
+GH_TAGNAME=	4a5369489d9dc187be44b09ccad694c04732444d
 
 USERS=		acme
 GROUPS=		acme

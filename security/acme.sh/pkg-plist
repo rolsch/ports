@@ -100,6 +100,7 @@ sbin/acme.sh
 %%PORTEXAMPLES%%%%EXAMPLESDIR%%/dnsapi/dns_cn.sh
 %%PORTEXAMPLES%%%%EXAMPLESDIR%%/dnsapi/dns_comlaude.sh
 %%PORTEXAMPLES%%%%EXAMPLESDIR%%/dnsapi/dns_connbyte.sh
+%%PORTEXAMPLES%%%%EXAMPLESDIR%%/dnsapi/dns_contabo.sh
 %%PORTEXAMPLES%%%%EXAMPLESDIR%%/dnsapi/dns_conoha.sh
 %%PORTEXAMPLES%%%%EXAMPLESDIR%%/dnsapi/dns_constellix.sh
 %%PORTEXAMPLES%%%%EXAMPLESDIR%%/dnsapi/dns_cpanel.sh
